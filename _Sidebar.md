@@ -8,14 +8,14 @@
 
 ## 💾 개발 기록
 
-- [📑 API 명세서](https://documenter.getpostman.com/view/31353886/2sB34mhxma#8b0aed3b-14db-4dac-a541-a902374c5d2c)
+- [[📑 API 명세서|📑-API-명세서]]
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
 - [[⚙️ 적용 기술|⚙️-적용-기술]]
 - [[🔨 개발 환경 구성|🔨-개발-환경-구성]]
 - [[🏗️ 시스템 아키텍쳐|🏗️-시스템-아키텍쳐]]
 
-## 💻 [개발 블로그]()
+## 💻 [개발 블로그](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%F0%9F%92%BB-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8)
 
 <details>
 <summary>1주차 Tech Post</summary>
