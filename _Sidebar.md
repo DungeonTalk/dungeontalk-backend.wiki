@@ -28,15 +28,6 @@
 </div>
 </details>
 
-<details>
-<summary>4주차 Tech Post</summary>
-<div markdown="1">
-
-- tets
-
-</div>
-</details>
-
 
 ## ⛹🏻 주간 스프린트
 
@@ -61,11 +52,6 @@
 - [[👨🏻‍💻 WEEK 1 개인 회고록 김영민|👨🏻‍💻-WEEK-1-개인-회고록-김영민]]
 - [[👨🏻‍💻 WEEK 1 개인 회고록 김동현|👨🏻‍💻-WEEK-1-개인-회고록-김동현]]
 - [[👨🏻‍💻 WEEK 1 개인 회고록 정호종|👨🏻‍💻-WEEK-1-개인-회고록-정호종]]
-
-</div>
-</details>
-
-<details>
 
 </div>
 </details>
