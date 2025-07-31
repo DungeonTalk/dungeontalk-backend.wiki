@@ -25,17 +25,6 @@
 </div>
 </details>
 
-
-## ⛹🏻 주간 스프린트
-
-<details>
-<summary>1주차 스프린트</summary>
-<div markdown="1">
-
-</div>
-</details>
-
-
 ## 📑 주간 회고
 
 <details>
