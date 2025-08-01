@@ -22,6 +22,7 @@
 <div markdown="1">
 
 - [Spring Webflux 활용하여 postgresql로 CRUD 되는지 테스트](https://www.notion.so/quiettcoding/Spring-Webflux-postgresql-CRUD-242de3f7e3a88008a371c5d0d39ac63e)
+- [던전톡 Google Gemini API 테스트](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%8D%98%EC%A0%84%ED%86%A1-Google-Gemini-API-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 </div>
 </details>
