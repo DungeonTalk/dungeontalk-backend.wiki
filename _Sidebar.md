@@ -21,6 +21,7 @@
 <summary>1주차 Tech Post</summary>
 <div markdown="1">
 
+- [Spring Webflux 활용하여 postgresql로 CRUD 되는지 테스트](https://www.notion.so/quiettcoding/Spring-Webflux-postgresql-CRUD-242de3f7e3a88008a371c5d0d39ac63e)
 
 </div>
 </details>
