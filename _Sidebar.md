@@ -11,7 +11,7 @@
 - [📑 API 명세서](https://documenter.getpostman.com/view/30979994/2sB3BAKs1H)
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
-- [[⚙️ 적용 기술|⚙️-적용-기술]]
+- [⚙️ QueryDSL 도입](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%E2%9A%99%EF%B8%8F-QueryDSL-%EB%8F%84%EC%9E%85)
 - [[🔨 개발 환경 구성|🔨-개발-환경-구성]]
 - [[🏗️ 시스템 아키텍쳐|🏗️-시스템-아키텍쳐]]
 
