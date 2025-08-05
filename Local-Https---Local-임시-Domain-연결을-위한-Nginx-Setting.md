@@ -113,7 +113,9 @@ Ping api.dt.com [127.0.0.1] 32바이트 데이터 사용:
 프로젝트를 실행시키고 브라우저에 다음 주소를 입력하여 NginxTest.html 화면이 잘 뜨면 성공입니다.    
 https://api.dt.com/NginxTest.html 
 다음과 같이 화면이 조회되면 성공입니다. 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f11ef4fc-5291-4518-96f2-49f50154f817" />
+
+<img width="436" height="185" alt="image" src="https://github.com/user-attachments/assets/d849c5f0-5b8e-4d59-911c-23b5b840af3d" />
+
 
 
 
