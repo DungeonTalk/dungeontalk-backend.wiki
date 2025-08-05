@@ -6,7 +6,38 @@
 * Poc 테스팅 당시 구현한 기록 정리 : https://spectacular-whimsey-ef1.notion.site/242aac0fec0d80b1b660c01d3d6e220a?source=copy_link
 * 이 프로젝트에서 구현 기록 정리: https://honored-paradox-fcc.notion.site/Local-Https-Domain-Nginx-245ac63f126080cc8770db86f63aafc7?source=copy_link
 <hr>
-<h2>DungeonTalk-backend에서 Local Https + Domain 세팅 과정</h2>
+
+# Local Https Local 임시 Domain 연결을 위한 사전 준비
+
+## 1. 먼저 `mkcert` 를 설치한다 .
+이때, 주의할 점은 관리자 권한으로 설치한다는 것이다.   
+(저의 경우 Powershell의 관리자 권한으로 실행을 했습니다)
+```jsx
+brew install mkcert      # Mac
+sudo apt install mkcert  # Ubuntu
+choco install mkcert     # Windows
+```
+
+## 2. 그 다음 루트 CA를 설치합니다. 
+```
+mkcert -install
+```
+그러면 로그가 다음과 같이 뜰 것이고, warning이 있지만 무시해도 되는 경고입니다. 
+```
+rsy@DESKTOP-GCO7LHS MINGW64 ~/IdeaProjects/f6-poc/poc (master)                                                                                                                      
+$ mkcert -install
+Created a new local CA 💥
+The local CA is now installed in the system trust store! ⚡️
+ERROR: failed to execute "keytool -importcert": exit status 1
+
+Warning: use -cacerts option to access cacerts keystore
+Certificate was added to keystore
+keytool error: java.io.FileNotFoundException: C:\Program Files\Java\jdk-17\lib\security\cacerts (�׼����� �źεǾ����ϴ�)
+
+```
+
+
+# 본격적인 DungeonTalk-backend에서 Local Https + Domain 세팅 과정
 <h3>1. 임시 도메인 “<a href="http://api.dt.com/">api.dt.com</a>”에 대한 인증서와 키 발급</h3>
 <p>루트 디렉토리에서 다음 명령어를 입력한다.</p>
 <pre><code class="language-jsx">mkcert api.dt.com
@@ -76,9 +107,13 @@ Ping api.dt.com [127.0.0.1] 32바이트 데이터 사용:
 </code></pre>
 <p>이것은 우리의 <a href="http://api.dt.com">api.dt.com</a> 도메인에 ping을 찍었고, 이는 127.0.0.1 즉, 우리 로컬 컴퓨터에 ping을 실행했다는 의미 입니다.</p>
 <p>127.0.0.1이라는 주소가 나오면 성공입니다.</p>
-<!-- notionvc: 646f6364-e071-414e-a628-eb6906f2f7f1 --><!--EndFragment-->
-</body>
+
+# Local에 Domain과 https가 잘 적용되었는지 test
+이는 제가 임시로 우리 resources 아래 static아래에 NginxTest.html 파일을 구현해놨습니다.    
+프로젝트를 실행시키고 브라우저에 다음 주소를 입력하여 NginxTest.html 화면이 잘 뜨면 성공입니다.    
+https://api.dt.com/NginxTest.html 
+다음과 같이 화면이 조회되면 성공입니다. 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f11ef4fc-5291-4518-96f2-49f50154f817" />
 
 
----
 
