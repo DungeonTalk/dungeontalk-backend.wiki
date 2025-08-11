@@ -22,7 +22,7 @@
 ## 💻 개발 블로그
 
 <details>
-<summary>1주차 Tech Post</summary>
+<summary>Tech Post</summary>
 <div markdown="1">
 
 - [Spring Webflux 활용하여 postgresql로 CRUD 되는지 테스트](https://www.notion.so/quiettcoding/Spring-Webflux-postgresql-CRUD-242de3f7e3a88008a371c5d0d39ac63e)
@@ -31,19 +31,3 @@
 </div>
 </details>
 
-## 📑 주간 회고
-
-<details>
-<summary>📝 1주차 주간 회고</summary>
-<div markdown="1">
-
-- [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 하민성|👨🏻‍💻-WEEK-1-개인-회고록-하민성]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 박상화|👨🏻‍💻-WEEK-1-개인-회고록-박상화]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 김재혁|👨🏻‍💻-WEEK-1-개인-회고록-김재혁]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 김영민|👨🏻‍💻-WEEK-1-개인-회고록-김영민]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 김동현|👨🏻‍💻-WEEK-1-개인-회고록-김동현]]
-- [[👨🏻‍💻 WEEK 1 개인 회고록 정호종|👨🏻‍💻-WEEK-1-개인-회고록-정호종]]
-
-</div>
-</details>
