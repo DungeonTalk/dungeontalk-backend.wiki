@@ -11,14 +11,19 @@
 - [📑 API 명세서](https://documenter.getpostman.com/view/30979994/2sB3BAKs1H)
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
-- [⚙️ QueryDSL 도입](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%E2%9A%99%EF%B8%8F-QueryDSL-%EB%8F%84%EC%9E%85)
+- [QueryDSL 도입](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%E2%9A%99%EF%B8%8F-QueryDSL-%EB%8F%84%EC%9E%85)
 - [[🔨 개발 환경 구성|🔨-개발-환경-구성]]
 - [[🏗️ 시스템 아키텍쳐|🏗️-시스템-아키텍쳐]]
 
-## 성열 기술 문서 
+## 🔐 인증 & 인가 개발 문서 (성열)
 - [[🔐 인증 & 인가 시스템 구축|🔐-인증-&-인가-시스템-구축]]
+
+## ⚙️ 프로젝트 세팅 개발 문서 (성열)
 - [[🕰️ Instant → KST 변환 JSON 직렬화 가이드|🕰️-Instant-KST-변환-JSON-직렬화-가이드]]
 
+## 🛡️ 보안 개발 문서 (성열)
+- [[🛡️ 보안 시스템 구축 1 - Replay Attack 방어|🛡️-보안-시스템-구축-1---Replay-Attack-방어]]
+- [[🛡️ 보안 시스템 구축 2 - Brute Force 방어|🛡️-보안-시스템-구축-2---Brute-Force-방어]]
 
 ## 💻 개발 블로그
 
