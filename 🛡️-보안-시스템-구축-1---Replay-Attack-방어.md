@@ -1,5 +1,13 @@
 # 📄 보안 - Replay Attack 방어 🚨
 
+## 도식도 
+- 간단 도식도
+<img width="820" height="469" alt="image" src="https://github.com/user-attachments/assets/d95cb0e8-5d07-482c-a5b6-50b6f62841b5" />   
+  
+- 세부 도식도
+<img width="820" height="469" alt="image" src="https://github.com/user-attachments/assets/87850e77-f5f2-47a1-9c46-9e67cab78dd6" />
+
+
 ## 1. Replay Attack(재전송 공격) 정의 📝
 
 **유효했던 요청을 공격자가 그대로 복사해서 재전송하는 공격** 
