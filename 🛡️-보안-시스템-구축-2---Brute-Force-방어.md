@@ -1,5 +1,4 @@
 
-## Brute Force란
 # Brute Force (무차별 대입 공격)
 
 **Brute Force(무차별 대입 공격)**란  
