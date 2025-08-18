@@ -13,7 +13,4 @@
   - 그라운드 룰, 커밋 컨벤션, 이슈 컨벤션, PR 컨벤션 등 최대한 자세히 규칙을 정했어요.
   - 🔗 [커밋, 이슈, PR 컨벤션](https://github.com/DungeonTalk)
 
-- 주간 스프린트별로 해당 기간에 겪은 어려움을 기록했다가 문서로 작성했어요.  
-  DungeonTalk의 [개발 블로그](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%F0%9F%92%BB-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8)에서 확인 가능해요.
-
 
