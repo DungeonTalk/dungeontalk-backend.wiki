@@ -11,7 +11,7 @@
 - [📑 API 명세서](https://documenter.getpostman.com/view/30979994/2sB3BAKs1H)
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
-- [QueryDSL 도입](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%E2%9A%99%EF%B8%8F-QueryDSL-%EB%8F%84%EC%9E%85)
+- [QueryDSL 스터디](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%E2%9A%99%EF%B8%8F-QueryDSL-%EB%8F%84%EC%9E%85)
 - [[🔨 개발 환경 구성|🔨-개발-환경-구성]]
 - [[🏗️ 시스템 아키텍쳐|🏗️-시스템-아키텍쳐]]
 - [Spring Webflux 활용하여 postgresql로 CRUD 되는지 테스트](https://www.notion.so/quiettcoding/Spring-Webflux-postgresql-CRUD-242de3f7e3a88008a371c5d0d39ac63e)
