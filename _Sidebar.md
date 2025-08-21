@@ -17,6 +17,9 @@
 - [Spring Webflux 활용하여 postgresql로 CRUD 되는지 테스트](https://www.notion.so/quiettcoding/Spring-Webflux-postgresql-CRUD-242de3f7e3a88008a371c5d0d39ac63e)
 - [던전톡 Google Gemini API 테스트](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%8D%98%EC%A0%84%ED%86%A1-Google-Gemini-API-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
+## 💬 채팅 개발 문서 (민성)
+- [✏️ TRPG 자동 퇴장 이슈 트러블슈팅 회고](https://github.com/DungeonTalk/dungeontalk-backend/wiki/TRPG-%EC%9E%90%EB%8F%99-%ED%87%B4%EC%9E%A5-%EC%9D%B4%EC%8A%88-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%ED%9A%8C%EA%B3%A0)
+
 ## 🔐 인증 & 인가 개발 문서 (성열)
 - [[🔐 인증 & 인가 시스템 구축|🔐-인증-&-인가-시스템-구축]]
 
