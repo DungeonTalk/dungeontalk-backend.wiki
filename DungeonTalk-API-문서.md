@@ -46,6 +46,8 @@ curl -X POST "http://localhost:8080/v1/auth/login" \
   }'
 ```
 
+<br/>
+
 ### 2. 캐릭터 생성
 ```bash
 curl -X POST "http://localhost:8080/v1/characters" \
@@ -57,6 +59,8 @@ curl -X POST "http://localhost:8080/v1/characters" \
   }'
 ```
 
+<br/>
+
 ### 3. 게임 매칭 참가
 ```bash
 curl -X POST "http://localhost:8080/v1/match/join" \
@@ -66,6 +70,8 @@ curl -X POST "http://localhost:8080/v1/match/join" \
     "worldTypeCode": "FANTASY"
   }'
 ```
+
+<br/>
 
 ### 4. AI 게임방 생성
 ```bash
@@ -80,6 +86,8 @@ curl -X POST "http://localhost:8080/v1/aichat/rooms" \
   }'
 ```
 
+<br/>
+
 ## HTTP 상태 코드
 
 | 코드 | 설명 |
@@ -92,6 +100,8 @@ curl -X POST "http://localhost:8080/v1/aichat/rooms" \
 | 404 | 리소스 없음 |
 | 409 | 충돌 (중복 등) |
 | 500 | 서버 내부 오류 |
+
+<br/>
 
 ## 개발자 도구
 
