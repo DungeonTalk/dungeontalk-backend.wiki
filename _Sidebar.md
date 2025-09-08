@@ -8,7 +8,7 @@
 
 ## 💾 개발 기록
 
-- [📑 API 명세서](https://documenter.getpostman.com/view/30979994/2sB3BAKs1H)
+- [📑 PoC API 명세서](https://documenter.getpostman.com/view/30979994/2sB3BAKs1H)
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
 - [QueryDSL 스터디](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%E2%9A%99%EF%B8%8F-QueryDSL-%EC%8A%A4%ED%84%B0%EB%94%94)
