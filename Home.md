@@ -110,6 +110,7 @@
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/8c47b628-36a5-4c8f-8aca-4d382771b692" />
 
+- 참고링크: https://www.youtube.com/watch?v=ZYNgE8trn2k&t=30s
 - 제한 시간 안에 클리어를 해야 합니다.
 - 참가한 플레이어들과 자유롭게 채팅을 할 수 있습니다.
 - 비속어 입력 시 자동으로 Block 처리됩니다.
