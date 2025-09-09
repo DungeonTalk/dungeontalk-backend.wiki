@@ -21,8 +21,15 @@
 
 <br/>
 
-## DungeonTalk 시연영상 + 플레이 방법
+## DungeonTalk 시연영상 + 게임 설명
 
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/ea64303d-2ada-486d-b287-939ce7e2d32e" />
+
+- 로그인을 한 다음 세계관을 선택합니다.
+- 세계관 선택 후 캐릭터를 생성합니다.
+- 캐릭터 생성 후 매칭 시작 버튼을 누른 다음 게임방 정원(3명)이 다 찰 때까지 대기합니다.
+- 정원이 다 차면 3명의 플레이어는 게임방에 자동 입장되며 본격적으로 게임을 시작합니다.
+- 링크: https://youtu.be/ZYNgE8trn2k
 
 <br/>
 
