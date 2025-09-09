@@ -29,6 +29,7 @@
 - 세계관 선택 후 캐릭터를 생성합니다.
 - 캐릭터 생성 후 매칭 시작 버튼을 누른 다음 게임방 정원(3명)이 다 찰 때까지 대기합니다.
 - 정원이 다 차면 3명의 플레이어는 게임방에 자동 입장되며 본격적으로 게임을 시작합니다.
+- 게임에 흥미를 더해줌과 동시에 원활한 게임 진행을 위해 타임 어택 규칙(15분)을 적용하였습니다.
 - 링크: https://youtu.be/ZYNgE8trn2k
 
 <br/>
@@ -95,28 +96,69 @@
 
 ## DungeonTalk의 기능
 
+### 캐릭터 생성
+
+<table>
+  <tr>
+    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/6dd6f671-42a6-4a69-8982-cf596ec3f9f3" /></td>
+    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/1382d03d-4cc5-4cf0-9d1d-8e5f29008f53" />
+</td>
+  </tr>
+</table>
+
+- 게임 진행에 필요한 캐릭터를 생성합니다.
+- 엘프, 인간, 드워프 중 하나를 선택한 다음 "캐릭터 생성하고 게임 시작" 버튼을 클릭합니다.
+
+<br/>
+
 ### 플레이어 매칭
 
-<img width="1426" height="857" alt="image" src="https://github.com/user-attachments/assets/27fec6fa-94dc-489d-9ab0-3c85d4b9c6fa" />
+<table>
+  <tr>
+    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/27fec6fa-94dc-489d-9ab0-3c85d4b9c6fa" /></td>
+    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/3e0fe9a8-b301-483a-993d-f02f1804c2e4" /></td>
+  </tr>
+</table>
 
-- 2~3문장 + 이미지
-- 상세 내용은 관련 문서로
+- 먼저 대기하고 있는 플레이어가 우선적으로 매칭이 됩니다.
+- 3명의 플레이어가 모이면 게임이 시작됩니다.
 
 <br/>
 
-### 캐릭터 생성
-- 2~3문장 + 이미지
-- 상세 내용은 관련 문서로
+### 게임 진행
+
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f562f2c5-8701-4fa1-8615-526f743f56a8" />
+
+<table>
+  <tr>
+    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/a2540b9e-9c24-4f96-b9c5-b0c002b74727" /></td>
+    <td><img width="357" height="613" alt="image" src="https://github.com/user-attachments/assets/c39ff458-bc9c-4dec-8e04-5f63bdc2b44e" /></td>
+</table>
+
+- 제한 시간 안에 클리어를 해야 합니다.
+- 참가한 플레이어들과 자유롭게 채팅을 할 수 있습니다.
+- 실시간 브로드캐스팅되며 비속어는 자동으로 Block 처리됩니다.
 
 <br/>
 
-### 실시간 채팅
-- 2~3문장 + 이미지
-- 상세 내용은 관련 문서로
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/d4304eaf-c874-4394-848a-16764a20c087" />
+<table>
+  <tr>
+    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/10797189-331b-48b5-83e5-1e2b3b1ab5e9" />
+</td>
+    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/42493c95-0586-4eab-9f12-e18f3d0f4b6e" /></td>
+  </tr>
+</table>
 
-### AI 게임마스터의 게임 진행
-- 2~3문장 + 이미지
-- 상세 내용은 관련 문서로
+- AI 게임 마스터가 진행할 수 있도록 플레이어는 자신이 취할 행동을 AI 채팅 창에 입력합니다.
+- 입력 후 `AI 응답 요청` 버튼을 클릭하면 AI가 응답을 생성하게 되며 참가 플레이어들은 대기합니다.
+- AI 게임 마스터가 응답을 하면 플레이어들은 응답 내용에 맞춰서 다음 행동을 결정할 수 있습니다.
+
+<br/>
+
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/e24f6a86-6005-4ca7-aa96-8543e63412ce" />
+
+- 제한시간 내에 게임을 클리어하면 자동으로 게임이 종료됩니다.
 
 <br/>
 
@@ -144,8 +186,8 @@ poc-b | (POC) 샘플 | https://github.com/DungeonTalk/poc-b
 - 11번의 테스트를 진행
 - 진행 절차
   - STEP 1: 테스트 할 기술 후보군 선정
-  - 테스트 프로젝트를 통한 기술 검증 & 데이터 수집
-  - PoC 결과를 통한 기술 적용 여부 판단
+  - STEP 2: 테스트 프로젝트를 통한 기술 검증 & 데이터 수집
+  - STEP 3: PoC 결과를 통한 기술 적용 여부 판단
 - 효과: '감'이 아닌 PoC 데이터의 직접적인 검증으로 확실성을 보장
 
 <br/>
@@ -155,14 +197,14 @@ poc-b | (POC) 샘플 | https://github.com/DungeonTalk/poc-b
 <table>
   <tr>
     <td><img width="450" height="350" alt="PR 컨벤션" src="https://github.com/user-attachments/assets/4fd51cc2-9987-4ed7-a946-8aa89846489e" /></td>
-    <td><img width="450" height="350" alt="커밋 컨벤션" src="https://github.com/user-attachments/assets/48f17e85-8d11-475f-bc95-0d9276fa38c3" /><td/>
+    <td><img width="450" height="350" alt="커밋 컨벤션" src="https://github.com/user-attachments/assets/48f17e85-8d11-475f-bc95-0d9276fa38c3" /></td>
   </tr>
 </table>
 
 <table>
   <tr>
     <td><img width="450" height="350" alt="이슈 유형" src="https://github.com/user-attachments/assets/788570e7-00f5-4013-9ed1-8b4b759a8e2c" /></td>
-    <td><img width="450" height="350" alt="이슈 내용 유형" src="https://github.com/user-attachments/assets/986867f8-e2f1-4c9f-93ac-052feb68ef5d" /><td/>
+    <td><img width="450" height="350" alt="이슈 내용 유형" src="https://github.com/user-attachments/assets/986867f8-e2f1-4c9f-93ac-052feb68ef5d" /></td>
   </tr>
 </table>
 
