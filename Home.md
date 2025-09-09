@@ -150,12 +150,6 @@ poc-b | (POC) 샘플 | https://github.com/DungeonTalk/poc-b
 
 <br/>
 
-## DungeonTalk의 활용기술
-- 표
-- 링크 (기술 스택 및 도입배경에 대한 설명)
-
-<br/>
-
 ## DungeonTalk의 협업 가이드
 
 <table>
