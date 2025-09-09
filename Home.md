@@ -60,8 +60,8 @@
 
 <table>
   <tr>
-    <td><img width="600" height="400"  alt="판타지세계관" src="https://github.com/user-attachments/assets/bf1cd729-616a-4712-b21a-3d646191618b" /></td>
-    <td><img width="600" height="400"  alt="좀비 아포칼립스 세계관" src="https://github.com/user-attachments/assets/6e980e00-be6a-476b-97a3-56c429397257" />
+    <td><img width="500" height="250"  alt="판타지세계관" src="https://github.com/user-attachments/assets/bf1cd729-616a-4712-b21a-3d646191618b" /></td>
+    <td><img width="500" height="250"  alt="좀비 아포칼립스 세계관" src="https://github.com/user-attachments/assets/6e980e00-be6a-476b-97a3-56c429397257" />
   </tr>
 </table>
 
