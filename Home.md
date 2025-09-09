@@ -13,10 +13,10 @@
 | 이름    | GitHub URL | 소개 메시지 | 역할
 |:------:|:---:|:---:|:---:|
 | 김&#x2060;형&#x2060;년 | [BroYears](https://github.com/BroYears) | DungeonTalk 프로젝트의 겜돌이 팀장. <br>“기획과 디자인은 저에게 맡겨주십시오!” | 팀 리딩, 게임 기획 & 설계, UI 설계 |
-| 류&#x2060;성&#x2060;열 | [passionryu](https://github.com/passionryu) | 열정과 체력은 문제없다! 열정만땅 개발자. <br>“캐싱과 인증에 대한 이슈는 걱정마세요!” | 인증 & 인가 + 보안 & 장애 대응 시스템 구축, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
+| 류&#x2060;성&#x2060;열 | [passionryu](https://github.com/passionryu) | 열정과 체력은 문제없다! 열정만땅 개발자. <br>“캐싱과 인증에 대한 이슈는 걱정마세요!” | 인증 & 인가 + 보안 & 장애 대응 시스템 구축, [PoC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
 | 유&#x2060;종&#x2060;명 | [YuJM](https://github.com/YuJM) | 팀에 혁신적인 솔루션을 제안하는 Tech PM. <br>“Poc 진행해보자~! 이렇게 해보는 건 어때?” | 프로젝트 관리, 기술 전략 관리, 프론트엔드 |
-| 문&#x2060;준&#x2060;원 | [moonjun1](https://github.com/moonjun1) | AI에 취했지만 기능 구현에 탁월한 도라에몽. <br>“AI 너무 좋은데요? AI 쪽은 제가 할게요!” | AI RAG 서비스와 Matching 서비스 개발, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
-| 하&#x2060;민&#x2060;성 | [codesche](https://github.com/codesche) | 문서와 규칙을 좋아하는 설계자. <br>“선개발 후기록 빌드, 개발자취는 남기자!” | 플레이어 채팅 기능 개발, CI/CD 구축, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
+| 문&#x2060;준&#x2060;원 | [moonjun1](https://github.com/moonjun1) | AI에 취했지만 기능 구현에 탁월한 도라에몽. <br>“AI 너무 좋은데요? AI 쪽은 제가 할게요!” | AI RAG 서비스와 Matching 서비스 개발, [PoC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
+| 하&#x2060;민&#x2060;성 | [codesche](https://github.com/codesche) | 문서와 규칙을 좋아하는 설계자. <br>“선개발 후기록 빌드, 개발자취는 남기자!” | 플레이어 채팅 기능 개발, CI/CD 구축, [PoC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
 | 이&#x2060;선&#x2060;민 | [sunm2n](https://github.com/sunm2n) | 기획과 개발, 영상 편집까지 맡은 열정 헌터. <br>“뭐든 맡겨만 주시면 다 해보겠습니다!” | 게임 기획, 게임 로직 개발, ERD 설계 |
 
 
@@ -121,14 +121,60 @@
 <br/>
 
 ## DungeonTalk의 사전검증 절차(PoC)
-- 작성 예정 1
-- 작성 예정 2
+
+### PoC 진행 내용
+Repository | Description | Link
+-- | -- | --
+python-ai-model | 던전톡에 사용하는 Fast API(ai 응답 정리) RAG  | https://github.com/DungeonTalk/python-ai-model
+POC-Master-Slave-Sentinel | (POC) Master/Slave/Sentinel 구성  | https://github.com/DungeonTalk/POC-Master-Slave-Sentinel
+Python-Spring | Python-Spring 연결 예시  | https://github.com/DungeonTalk/Python-Spring
+poc-local-RAG | 로컬 RAG 테스트 | https://github.com/DungeonTalk/poc-local-RAG
+poc-a | (POC) 샘플 | https://github.com/DungeonTalk/poc-a
+poc-dice | TRPG 주사위 로직 샘플  | https://github.com/DungeonTalk/poc-dice
+poc-querydsl-test | QueryDSL 데모 프로젝트 | https://github.com/DungeonTalk/poc-querydsl-test
+poc-n8n-test | n8n 테스트  | https://github.com/DungeonTalk/poc-n8n-test
+poc-test-websocket | STOMP + WebSocket 활용 | https://github.com/DungeonTalk/poc-test-websocket
+poc-c | (POC) 샘플 | https://github.com/DungeonTalk/poc-c
+poc-b | (POC) 샘플 | https://github.com/DungeonTalk/poc-b
+
+### 요약
+
+- 게임 + AI 서비스라는 처음 접해보는 낯선 도메인 때문에 개발 진행에 앞서 사전검증 절차가 필요했습니다.
+- 개발에 착수하기 전, 4일간 PoC 과정을 진행하였습니다(PoC - Proof of Concept).
+- 11번의 테스트를 진행
+- 진행 절차
+  - STEP 1: 테스트 할 기술 후보군 선정
+  - 테스트 프로젝트를 통한 기술 검증 & 데이터 수집
+  - PoC 결과를 통한 기술 적용 여부 판단
+- 효과: '감'이 아닌 PoC 데이터의 직접적인 검증으로 확실성을 보장
 
 <br/>
 
 ## DungeonTalk의 활용기술
 - 표
 - 링크 (기술 스택 및 도입배경에 대한 설명)
+
+<br/>
+
+## DungeonTalk의 협업 가이드
+
+<table>
+  <tr>
+    <td><img width="450" height="350" alt="PR 컨벤션" src="https://github.com/user-attachments/assets/4fd51cc2-9987-4ed7-a946-8aa89846489e" /></td>
+    <td><img width="450" height="350" alt="커밋 컨벤션" src="https://github.com/user-attachments/assets/48f17e85-8d11-475f-bc95-0d9276fa38c3" /><td/>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td><img width="450" height="350" alt="이슈 유형" src="https://github.com/user-attachments/assets/788570e7-00f5-4013-9ed1-8b4b759a8e2c" /></td>
+    <td><img width="450" height="350" alt="이슈 내용 유형" src="https://github.com/user-attachments/assets/986867f8-e2f1-4c9f-93ac-052feb68ef5d" /><td/>
+  </tr>
+</table>
+
+- 커밋 컨벤션, 이슈 컨벤션, PR 컨벤션 정하여 일관된 개발 흐름 유지
+- 분기 브랜치 생성시 `feature/dgt-99` 형태로 작성 (dgt-dungeontlak의 약자)
+- Git Flow 활용한 브랜치 전략
 
 <br/>
 
