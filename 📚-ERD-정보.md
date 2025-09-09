@@ -291,12 +291,12 @@ erDiagram
 - **역할**: 방 단위의 시간순 스트림(`room_id`, `sender_id`, `content`, `type`, `created_at`).  
 - **설계 근거**: 초고속 쓰기/읽기, 무한스크롤·페이지네이션에 최적.  
 
-<br/>
-
 **운영 팁**  
 - 인덱스: `{ room_id: 1, created_at: 1 }` 또는 `{ room_id: 1, _id: 1 }`(ObjectId 시간성 활용).  
 - 저장량이 크면 샤딩: `hashed(room_id)` 추천(특정 방 핫스팟 분산).  
 - 보존정책 있으면 `created_at` **TTL 인덱스**로 자동 정리.  
+
+<br/>
 
 ### 3.3 AI 던전: AI_GAME_ROOM, AI_GAME_MESSAGE
 - **역할**: AI가 마스터인 턴 진행형 대화.  
