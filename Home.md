@@ -118,16 +118,16 @@
 
 - 제한 시간 안에 클리어를 해야 합니다.
 - 참가한 플레이어들과 자유롭게 채팅을 할 수 있습니다.
-- 실시간 브로드캐스팅되며 비속어는 자동으로 Block 처리됩니다.
+- 비속어 입력 시 자동으로 Block 처리됩니다.
 
 <br/>
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d4304eaf-c874-4394-848a-16764a20c087" />
+<img width="1000" height="600" alt="AI 응답" src="https://github.com/user-attachments/assets/d4304eaf-c874-4394-848a-16764a20c087" />
 <table>
   <tr>
-    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/10797189-331b-48b5-83e5-1e2b3b1ab5e9" />
+    <td><img width="500" height="350" alt="응답 대기" src="https://github.com/user-attachments/assets/10797189-331b-48b5-83e5-1e2b3b1ab5e9" />
 </td>
-    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/42493c95-0586-4eab-9f12-e18f3d0f4b6e" /></td>
+    <td><img width="500" height="350" alt="응답 대응" src="https://github.com/user-attachments/assets/42493c95-0586-4eab-9f12-e18f3d0f4b6e" /></td>
   </tr>
 </table>
 
@@ -137,7 +137,7 @@
 
 <br/>
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/e24f6a86-6005-4ca7-aa96-8543e63412ce" />
+<img width="1000" height="600" alt="게임 클리어" src="https://github.com/user-attachments/assets/e24f6a86-6005-4ca7-aa96-8543e63412ce" />
 
 - 제한시간 내에 게임을 클리어하면 자동으로 게임이 종료됩니다.
 
