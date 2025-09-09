@@ -11,7 +11,7 @@
 ## 👥 DungeonTalk 팀원 소개 및 역할
 
 | 이름 | GitHub URL | 소개 메시지 | 역할
-|:----------:|:----------:|:-------:|:-------------:|
+|:---:|:---:|:---:|:---:|
 | 👑 김형년 | [BroYears](https://github.com/BroYears) | DungeonTalk 프로젝트를 담당하는 겜돌이 팀장. <br>“기획과 디자인은 저에게 맡겨주십시오!” | 팀 리딩, 게임 기획 & 설계, UI 설계
 | 🧑🏻‍💻 류성열 | [passionryu](https://github.com/passionryu) | 열정하면 누구에게 지지 않는다! 효율 만점 개발자. <br>“캐싱과 인증에 대한 이슈는 제가 해결하겠습니다!” |인증 & 인가 시스템 구축, 보안 & 장애 대응 시스템 구축, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행
 | 👨‍💻 유종명 | [YuJM](https://github.com/YuJM) | 최신 기술을 적극적으로 실험하며, 팀에 혁신적인 솔루션을 제안하는 Tech PM. <br>“Poc 진행해보자~! 이렇게 해보는 건 어때?” | 프로젝트 관리, 기술 전략 관리, 프론트엔드
