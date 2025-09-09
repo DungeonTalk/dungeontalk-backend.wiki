@@ -134,12 +134,6 @@
 
 <br/>
 
-<img width="1000" height="600" alt="게임 클리어" src="https://github.com/user-attachments/assets/e24f6a86-6005-4ca7-aa96-8543e63412ce" />
-
-- 제한시간 내에 게임을 클리어하면 자동으로 게임이 종료됩니다.
-
-<br/>
-
 ## DungeonTalk의 공략
 
 ### 좀비 아포칼립스 세계관 공략
