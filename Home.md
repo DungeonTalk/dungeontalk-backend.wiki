@@ -75,25 +75,6 @@
 
 <br/>
 
-## DungeonTalk의 공략
-
-### 좀비 아포칼립스 세계관 공략
-- 게임 목표: 통신탑에 있는 신호기를 재부팅한 다음 뉴캠프로 돌아온다.
-- 플레이어는 총 3명으로 구성된다.
-- 뉴캠프를 떠나기 전에 장비들을 챙긴다.
-  - 일본도, AK47, 권총, 기타 등등
-- 사이오닉 에너지, 암흑 에너지, 화염 에너지를 활용하여 좀비와 워커(특수 좀비)들을 제거하면 게임 진행이 더 빨라질 수 있다.
-
-<br/>
-
-### 판타지 세계관 공략
-- 게임 목표: 유물 얻기
-- 플레이어는 총 3명으로 구성된다.
-- 처음 시작할 때 특정 인원들에게 역할을 부여한다.
-- 팀원들이 사이오닉 에너지, 암흑 에너지 그리고 달빛의 힘을 활용할 수 있도록 한다.
-
-<br/>
-
 ## DungeonTalk의 기능
 
 ### 캐릭터 생성
@@ -127,12 +108,12 @@
 
 ### 게임 진행
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f562f2c5-8701-4fa1-8615-526f743f56a8" />
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/f562f2c5-8701-4fa1-8615-526f743f56a8" />
 
 <table>
   <tr>
-    <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/a2540b9e-9c24-4f96-b9c5-b0c002b74727" /></td>
-    <td><img width="357" height="613" alt="image" src="https://github.com/user-attachments/assets/c39ff458-bc9c-4dec-8e04-5f63bdc2b44e" /></td>
+    <td><img width="350" height="500" alt="image" src="https://github.com/user-attachments/assets/a2540b9e-9c24-4f96-b9c5-b0c002b74727" /></td>
+    <td><img width="350" height="500" alt="image" src="https://github.com/user-attachments/assets/c39ff458-bc9c-4dec-8e04-5f63bdc2b44e" /></td>
 </table>
 
 - 제한 시간 안에 클리어를 해야 합니다.
@@ -141,7 +122,7 @@
 
 <br/>
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/d4304eaf-c874-4394-848a-16764a20c087" />
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d4304eaf-c874-4394-848a-16764a20c087" />
 <table>
   <tr>
     <td><img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/10797189-331b-48b5-83e5-1e2b3b1ab5e9" />
@@ -156,9 +137,28 @@
 
 <br/>
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/e24f6a86-6005-4ca7-aa96-8543e63412ce" />
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/e24f6a86-6005-4ca7-aa96-8543e63412ce" />
 
 - 제한시간 내에 게임을 클리어하면 자동으로 게임이 종료됩니다.
+
+<br/>
+
+## DungeonTalk의 공략
+
+### 좀비 아포칼립스 세계관 공략
+- 게임 목표: 통신탑에 있는 신호기를 재부팅한 다음 뉴캠프로 돌아온다.
+- 플레이어는 총 3명으로 구성된다.
+- 뉴캠프를 떠나기 전에 장비들을 챙긴다.
+  - 일본도, AK47, 권총, 기타 등등
+- 사이오닉 에너지, 암흑 에너지, 화염 에너지를 활용하여 좀비와 워커(특수 좀비)들을 제거하면 게임 진행이 더 빨라질 수 있다.
+
+<br/>
+
+### 판타지 세계관 공략
+- 게임 목표: 유물 얻기
+- 플레이어는 총 3명으로 구성된다.
+- 처음 시작할 때 특정 인원들에게 역할을 부여한다.
+- 팀원들이 사이오닉 에너지, 암흑 에너지 그리고 달빛의 힘을 활용할 수 있도록 한다.
 
 <br/>
 
