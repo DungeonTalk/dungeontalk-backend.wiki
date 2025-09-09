@@ -15,7 +15,7 @@
 | 김&#x2060;형&#x2060;년 | [BroYears](https://github.com/BroYears) | DungeonTalk 프로젝트의 겜돌이 팀장. <br>“기획과 디자인은 저에게 맡겨주십시오!” | 팀 리딩, 게임 기획 & 설계, UI 설계 |
 | 류&#x2060;성&#x2060;열 | [passionryu](https://github.com/passionryu) | 열정과 체력은 문제없다! 열정만땅 개발자. <br>“캐싱과 인증에 대한 이슈는 걱정마세요!” | 인증 & 인가 + 보안 & 장애 대응 시스템 구축, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
 | 유&#x2060;종&#x2060;명 | [YuJM](https://github.com/YuJM) | 팀에 혁신적인 솔루션을 제안하는 Tech PM. <br>“Poc 진행해보자~! 이렇게 해보는 건 어때?” | 프로젝트 관리, 기술 전략 관리, 프론트엔드 |
-| 문&#x2060;준&#x2060;원 | [moonjun1](https://github.com/moonjun1) | AI에 흠뻑 취했지만 기능 구현에 탁월한 도라에몽. <br>“AI 너무 좋은데요? AI 쪽은 제가 할게요!” | AI RAG 서비스와 Matching 서비스 개발, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
+| 문&#x2060;준&#x2060;원 | [moonjun1](https://github.com/moonjun1) | AI에 취했지만 기능 구현에 탁월한 도라에몽. <br>“AI 너무 좋은데요? AI 쪽은 제가 할게요!” | AI RAG 서비스와 Matching 서비스 개발, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
 | 하&#x2060;민&#x2060;성 | [codesche](https://github.com/codesche) | 문서와 규칙을 좋아하는 설계자. <br>“선개발 후기록 빌드, 개발자취는 남기자!” | 플레이어 채팅 기능 개발, CI/CD 구축, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
 | 이&#x2060;선&#x2060;민 | [sunm2n](https://github.com/sunm2n) | 기획과 개발, 영상 편집까지 맡은 열정 헌터. <br>“뭐든 맡겨만 주시면 다 해보겠습니다!” | 게임 기획, 게임 로직 개발, ERD 설계 |
 
