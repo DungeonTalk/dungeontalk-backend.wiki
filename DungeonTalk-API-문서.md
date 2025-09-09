@@ -83,7 +83,6 @@ GET | /v1/member/status/me | 내 정보 조회 | MemberController.java
 
 ## v1/rooms
 
-<html><head></head><body>
 메서드 | 경로 | 요약 | 컨트롤러
 -- | -- | -- | --
 POST | /v1/rooms | 룸 생성 (🔧 기존: “룸 정보 조회”) | UnifiedRoomController.java
@@ -92,7 +91,6 @@ POST | /v1/rooms/ai/{roomId}/start | AI 게임 세션 시작 | UnifiedRoomContro
 GET | /v1/rooms/available | 입장 가능한 룸 목록 조회 (🔧 기존: “룸 참여”) | UnifiedRoomController.java
 GET | /v1/rooms/factory/status | 팩토리 상태 조회 (🔧 기존: “AI 게임 세션 시작”) | UnifiedRoomController.java
 GET | /v1/rooms/user/{memberId} | 사용자 참여 룸 목록 조회 (🔧 기존: “룸 삭제”) | UnifiedRoomController.java
-— | /v1/rooms/v1/rooms | (중복/오타로 보임 — 실제 코드엔 없음) | UnifiedRoomController.java
 DELETE | /v1/rooms/{roomType}/{roomId} | 룸 삭제 (🔧 기존: “팩토리 상태 조회”) | UnifiedRoomController.java
 GET | /v1/rooms/{roomType}/{roomId} | 룸 정보 조회 | UnifiedRoomController.java
 POST | /v1/rooms/{roomType}/{roomId}/join | 룸 참여 | UnifiedRoomController.java
