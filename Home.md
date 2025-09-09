@@ -108,8 +108,6 @@
 
 ### 게임 진행
 
-<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/f562f2c5-8701-4fa1-8615-526f743f56a8" />
-
 <table>
   <tr>
     <td><img width="350" height="500" alt="image" src="https://github.com/user-attachments/assets/a2540b9e-9c24-4f96-b9c5-b0c002b74727" /></td>
@@ -122,7 +120,6 @@
 
 <br/>
 
-<img width="1000" height="600" alt="AI 응답" src="https://github.com/user-attachments/assets/d4304eaf-c874-4394-848a-16764a20c087" />
 <table>
   <tr>
     <td><img width="500" height="350" alt="응답 대기" src="https://github.com/user-attachments/assets/10797189-331b-48b5-83e5-1e2b3b1ab5e9" />
