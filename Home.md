@@ -108,11 +108,7 @@
 
 ### 게임 진행
 
-<table>
-  <tr>
-    <td><img width="350" height="500" alt="image" src="https://github.com/user-attachments/assets/a2540b9e-9c24-4f96-b9c5-b0c002b74727" /></td>
-    <td><img width="350" height="500" alt="image" src="https://github.com/user-attachments/assets/c39ff458-bc9c-4dec-8e04-5f63bdc2b44e" /></td>
-</table>
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/5602a1ab-a818-46b9-b208-6fea389f81eb" />
 
 - 제한 시간 안에 클리어를 해야 합니다.
 - 참가한 플레이어들과 자유롭게 채팅을 할 수 있습니다.
@@ -122,11 +118,14 @@
 
 <table>
   <tr>
-    <td><img width="500" height="350" alt="응답 대기" src="https://github.com/user-attachments/assets/10797189-331b-48b5-83e5-1e2b3b1ab5e9" />
+    <td><img width="400" height="350" alt="응답 대기" src="https://github.com/user-attachments/assets/10797189-331b-48b5-83e5-1e2b3b1ab5e9" />
 </td>
-    <td><img width="500" height="350" alt="응답 대응" src="https://github.com/user-attachments/assets/42493c95-0586-4eab-9f12-e18f3d0f4b6e" /></td>
+    <td><img width="400" height="350" alt="응답 대응" src="https://github.com/user-attachments/assets/42493c95-0586-4eab-9f12-e18f3d0f4b6e" /></td>
   </tr>
 </table>
+
+
+<img width="1433" height="854" alt="image" src="https://github.com/user-attachments/assets/e652b90e-1be0-49ae-a022-b46e208a994b" />
 
 - AI 게임 마스터가 진행할 수 있도록 플레이어는 자신이 취할 행동을 AI 채팅 창에 입력합니다.
 - 입력 후 `AI 응답 요청` 버튼을 클릭하면 AI가 응답을 생성하게 되며 참가 플레이어들은 대기합니다.
