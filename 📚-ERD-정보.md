@@ -1,4 +1,9 @@
 
+<img width="1000" height="800" alt="ERD" src="https://github.com/user-attachments/assets/0060b326-9c42-45e5-ac99-d852077e07c4" />
+
+
+<br/>
+
 ```mermaid
 erDiagram
   %% =========================
