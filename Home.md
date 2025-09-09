@@ -19,6 +19,10 @@
 | 하&#x2060;민&#x2060;성 | [codesche](https://github.com/codesche) | 문서와 규칙을 좋아하는 설계자. <br>“선개발 후기록 빌드, 개발자취는 남기자!” | 플레이어 채팅 기능 개발, CI/CD 구축, [PoC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행 |
 | 이&#x2060;선&#x2060;민 | [sunm2n](https://github.com/sunm2n) | 기획과 개발, 영상 편집까지 맡은 열정 헌터. <br>“뭐든 맡겨만 주시면 다 해보겠습니다!” | 게임 기획, 게임 로직 개발, ERD 설계 |
 
+<br/>
+
+## DungeonTalk 시연영상 + 플레이 방법
+
 
 <br/>
 
@@ -47,12 +51,6 @@
   - 추가 확장판이나 다른 시스템을 구매/학습해야 새로운 세계 경험을 할 수 있습니다.
   - GM 개인의 역량에 따라 세계의 깊이나 재미가 크게 달라집니다.
   - **문제해결을 위해 RAG 기술 도입하였습니다.**
-
-<br/>
-
-## DungeonTalk 게임 플레이 방법
-- 작성 예정 1
-- 작성 예정 2
 
 <br/>
 
@@ -90,13 +88,10 @@
 
 ## DungeonTalk의 기능
 
-### 실시간 채팅
-- 2~3문장 + 이미지
-- 상세 내용은 관련 문서로
-
-<br/>
-
 ### 플레이어 매칭
+
+<img width="1426" height="857" alt="image" src="https://github.com/user-attachments/assets/27fec6fa-94dc-489d-9ab0-3c85d4b9c6fa" />
+
 - 2~3문장 + 이미지
 - 상세 내용은 관련 문서로
 
@@ -108,11 +103,9 @@
 
 <br/>
 
-### 게임방/채팅방 관리
+### 실시간 채팅
 - 2~3문장 + 이미지
 - 상세 내용은 관련 문서로
-
-<br/>
 
 ### AI 게임마스터의 게임 진행
 - 2~3문장 + 이미지
