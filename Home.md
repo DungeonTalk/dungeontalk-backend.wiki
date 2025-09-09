@@ -58,10 +58,12 @@
 
 ## DungeonTalk의 세계관
 
-<p align="center">
-  <img width="500"  alt="판타지세계관" src="https://github.com/user-attachments/assets/bf1cd729-616a-4712-b21a-3d646191618b" />
-  <img width="500"  alt="좀비 아포칼립스 세계관" src="https://github.com/user-attachments/assets/6e980e00-be6a-476b-97a3-56c429397257" />
-</p>
+<table>
+  <tr>
+    <td><img width="600" height="400"  alt="판타지세계관" src="https://github.com/user-attachments/assets/bf1cd729-616a-4712-b21a-3d646191618b" /></td>
+    <td><img width="600" height="400"  alt="좀비 아포칼립스 세계관" src="https://github.com/user-attachments/assets/6e980e00-be6a-476b-97a3-56c429397257" />
+  </tr>
+</table>
 
 - 플레이어는 판타지 세계관과 좀비 아포칼립스 세계관 중 하나를 선택하여 게임을 진행합니다.
 
