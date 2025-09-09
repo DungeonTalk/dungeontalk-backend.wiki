@@ -1,9 +1,5 @@
 # 🎮 DungeonTalk
 
-## [[✨ 프로젝트 소개|Home]]
-
-- [[🗂 기술 스택 및 주요 기능|🗂-기술-스택-및-주요-기능]]
-- [[📜 협업 가이드|📜-협업-가이드]]
 
 ## 💾 개발 기록
 
@@ -12,6 +8,7 @@
 - [[📚 ERD 정보|📚-ERD-정보]]
 - [QueryDSL 스터디](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%E2%9A%99%EF%B8%8F-QueryDSL-%EC%8A%A4%ED%84%B0%EB%94%94)
 - [[🔨 개발 환경 구성|🔨-개발-환경-구성]]
+- [[📜 협업 가이드|📜-협업-가이드]]
 - [[🏗️ 시스템 아키텍쳐|🏗️-시스템-아키텍쳐]]
 - [Spring Webflux 활용하여 postgresql로 CRUD 되는지 테스트](https://www.notion.so/quiettcoding/Spring-Webflux-postgresql-CRUD-242de3f7e3a88008a371c5d0d39ac63e)
 - [던전톡 Google Gemini API 테스트](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%8D%98%EC%A0%84%ED%86%A1-Google-Gemini-API-%ED%85%8C%EC%8A%A4%ED%8A%B8)
