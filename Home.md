@@ -8,16 +8,17 @@
 
 <br/>
 
-## 👥 DungeonTalk 팀원 소개
+## 👥 DungeonTalk 팀원 소개 및 역할
 
-| 이름 | GitHub URL | 소개 메시지 |
-|:------:|:-------------:|:-------------:|
-| 👑 김형년 | [BroYears](https://github.com/BroYears) | DungeonTalk 프로젝트를 담당하는 겜돌이 팀장. ☕<br>“기획과 디자인은 저에게 맡겨주십시오!” |
-| 🧑🏻‍💻 류성열 | [passionryu](https://github.com/passionryu) | 열정하면 누구에게 지지 않는다! 효율 만점 개발자. 🎧<br>“캐싱과 인증에 대한 이슈는 제가 해결하겠습니다!” |
-| 👨‍💻 유종명 | [YuJM](https://github.com/YuJM) | 최신 기술을 적극적으로 실험하며, 팀에 혁신적인 솔루션을 제안하는 테크 리더. 📐<br>“Poc 진행해보자~! 이렇게 해보는 건 어때?” |
-| 🧑🏻‍💻 문준원 | [moonjun1](https://github.com/moonjun1) | AI에 흠뻑 취했지만 기능 구현에 탁월한 도라에몽. ⚖️<br>“AI 너무 좋은데요? AI 관련 기술은 저에게 맡겨주십시오!” |
-| 🧑🏻‍💻 하민성 | [codesche](https://github.com/codesche) | 문서와 규칙을 좋아하는 설계자, 전반적인 개발 흐름 담당. 📃<br>“선개발 후기록 빌드 유지 + Git 관리가 개발의 5할 이상!” |
-| 🧑🏻‍💻 이선민 | [sunm2n](https://github.com/sunm2n) | 기획과 개발, 영상 편집까지 맡은 다재다능한 열정 헌터. 🧘‍♂️<br>“뭐든지 맡겨만 주시면 다 해보겠습니다!” |
+| 이름 | GitHub URL | 소개 메시지 | 역할
+|:------:|:-------------:|:-------------:|:-------------:|
+| 👑 김형년 | [BroYears](https://github.com/BroYears) | DungeonTalk 프로젝트를 담당하는 겜돌이 팀장. ☕<br>“기획과 디자인은 저에게 맡겨주십시오!” | 팀 리딩, 게임 기획 & 설계, UI 설계
+| 🧑🏻‍💻 류성열 | [passionryu](https://github.com/passionryu) | 열정하면 누구에게 지지 않는다! 효율 만점 개발자. 🎧<br>“캐싱과 인증에 대한 이슈는 제가 해결하겠습니다!” |인증 & 인가 시스템 구축, 보안 & 장애 대응 시스템 구축, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행
+| 👨‍💻 유종명 | [YuJM](https://github.com/YuJM) | 최신 기술을 적극적으로 실험하며, 팀에 혁신적인 솔루션을 제안하는 테크 리더. 📐<br>“Poc 진행해보자~! 이렇게 해보는 건 어때?” | 프로젝트 관리, 기술 전략 관리, 프론트엔드
+| 🧑🏻‍💻 문준원 | [moonjun1](https://github.com/moonjun1) | AI에 흠뻑 취했지만 기능 구현에 탁월한 도라에몽. ⚖️<br>“AI 너무 좋은데요? AI 관련 기술은 저에게 맡겨주십시오!” | AI RAG 서비스 개발, Matching 서비스 개발, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행
+| 🧑🏻‍💻 하민성 | [codesche](https://github.com/codesche) | 문서와 규칙을 좋아하는 설계자, 전반적인 개발 흐름 담당. 📃<br>“선개발 후기록 빌드 유지 + Git 관리가 개발의 5할 이상!” | 플레이어 채팅 기능 개발, CI/CD 구축 및 담당, [POC](https://github.com/DungeonTalk/dungeontalk-backend/wiki/Home/_edit#dungeontalk%EC%9D%98-%EC%82%AC%EC%A0%84%EA%B2%80%EC%A6%9D-%EC%A0%88%EC%B0%A8poc) 진행
+| 🧑🏻‍💻 이선민 | [sunm2n](https://github.com/sunm2n) | 기획과 개발, 영상 편집까지 맡은 다재다능한 열정 헌터. 🧘‍♂️<br>“뭐든지 맡겨만 주시면 다 해보겠습니다!” | 게임 기획, 게임 로직 개발, ERD 설계
+
 
 <br/>
 
