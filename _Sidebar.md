@@ -7,7 +7,7 @@
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
 - [[📚 ERD 정보|📚-ERD-정보]]
 - [QueryDSL 스터디](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%E2%9A%99%EF%B8%8F-QueryDSL-%EC%8A%A4%ED%84%B0%EB%94%94)
-- [[🔨 개발 환경 구성|🔨-개발-환경-구성]]
+- [🔨 개발 환경 & 기술 스택](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%F0%9F%94%A8-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1-&-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [[📜 협업 가이드|📜-협업-가이드]]
 - [[🏗️ 시스템 아키텍쳐|🏗️-시스템-아키텍쳐]]
 - [Spring Webflux 활용하여 postgresql로 CRUD 되는지 테스트](https://www.notion.so/quiettcoding/Spring-Webflux-postgresql-CRUD-242de3f7e3a88008a371c5d0d39ac63e)
