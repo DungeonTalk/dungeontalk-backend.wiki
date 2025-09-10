@@ -1,7 +1,7 @@
 # 🎮 DungeonTalk
 
 
-## 💾 개발 기록
+## 💾 DungeonTalk 레퍼런스 자료
 
 - [📑 PoC API 명세서](https://documenter.getpostman.com/view/30979994/2sB3BAKs1H)
 - [[🍥 와이어 프레임|🍥-와이어-프레임]]
