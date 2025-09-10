@@ -37,6 +37,7 @@
 θ = 45°  → 코사인 = 0.7  (비슷한 의미)
 θ = 90°  → 코사인 = 0.0  (관련 없음)
 θ = 180° → 코사인 = -1.0 (정반대 의미)
+<img width="802" height="258" alt="스크린샷 2025-08-21 115422" src="https://github.com/user-attachments/assets/8823de6c-af6c-4603-b32e-9ecdc32259f5" />
 
 </code></pre>
 <h3><strong>실제 예시</strong></h3>
@@ -46,6 +47,7 @@
 - &quot;NPC_케인_상인.txt&quot; = [0.3, 0.7, -0.2, 0.5, ...] → 코사인 유사도: 0.95
 - &quot;NPC_엘리사_여관.txt&quot; = [0.1, 0.3, 0.8, -0.2, ...] → 코사인 유사도: 0.23
 - &quot;아이템_무기.txt&quot; = [0.0, 0.1, 0.2, 0.9, ...] → 코사인 유사도: 0.15
+<img width="1152" height="254" alt="image" src="https://github.com/user-attachments/assets/88abbd0f-1926-4486-91ad-95820ecea55a" />
 
 → 케인 상인 문서가 가장 높은 유사도로 선택됨
 
