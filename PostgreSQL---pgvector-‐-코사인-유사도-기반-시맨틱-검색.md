@@ -148,7 +148,9 @@
 </code></pre>
 <h2><strong>🚀 하이브리드 검색의 장점</strong></h2>
 <h3><strong>관계형 DB + 벡터 검색 조합</strong></h3>
-<pre><code>✅ 메타데이터 필터링
+
+```
+✅ 메타데이터 필터링
    - 세계관별 문서 분류 (FANTASY_, ZOMBIE_)
    - 문서 타입별 검색 (NPC, 아이템, 규칙)
 
@@ -163,8 +165,8 @@
 ✅ 성능 최적화
    - HNSW 인덱스로 빠른 벡터 검색
    - B-tree 인덱스로 메타데이터 필터링
+```
 
-</code></pre>
 <p>이렇게 PostgreSQL + pgvector는 전통적인 관계형 DB의 장점과 최신 벡터 검색 기술을 결합해서, 정확하고 빠른 시맨틱 검색을 제공합니다.</p>
 <!-- notionvc: 74df2b9a-0869-4e8b-be6e-7e6a38302a2f --><!--EndFragment-->
 </body>
