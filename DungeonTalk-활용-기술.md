@@ -10,7 +10,6 @@
 
 <img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/cd532e61-79ed-4fec-994c-05298ebb4396" />
 
-
 - 채팅방에 접속한 사용자가 대화할 수 있도록 WebSocket + STOMP 기반 채팅 기능을 구현했습니다. 
 - 사용자의 닉네임은 PostgreSQL에서 조회하고, 채팅 메시지는 MongoDB에 저장하며, Redis(Valkey) Pub/Sub을 통해 멀티 서버 간 실시간 동기화를 지원했습니다.
 - Client가 메시지를 전송하면 Spring Boot 서버가 PostgreSQL에서 사용자 정보(닉네임) 조회
@@ -57,13 +56,13 @@
 
 ## 시간 표준화 위한 Instant 클래스 적용
 
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/eaeb47eb-c77c-462e-a589-db44f28374c3" />
+<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/eaeb47eb-c77c-462e-a589-db44f28374c3" />
 
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
+<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
 
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/c73b3d0b-15c5-4057-bd1f-bd1cfd60bc00" />
+<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/c73b3d0b-15c5-4057-bd1f-bd1cfd60bc00" />
 
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/737661e5-85b9-4239-a6ff-a0e849a5ee5c" />
+<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/737661e5-85b9-4239-a6ff-a0e849a5ee5c" />
 
 - 확장성을 고려하여 멀티 서버 및 글로벌 환경에서 발생하는 시간 불일치 문제를 해결하기 위해 Instant 기반의 UTC 표준 시간을 전 서비스에 도입하였습니다. 
 - 메시지 생성, DB 저장, 로그 기록에 일관성 있게 적용하여 시간 데이터의 무결성을 확보하였으며 클라이언트 쪽에선 지역 시간대로 변환할 수 있도록 설계하였습니다. 
