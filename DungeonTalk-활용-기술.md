@@ -56,13 +56,13 @@
 
 ## 시간 표준화 위한 Instant 클래스 적용
 
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
+
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/c73b3d0b-15c5-4057-bd1f-bd1cfd60bc00" />
+
 <img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/737661e5-85b9-4239-a6ff-a0e849a5ee5c" />
 
 <img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/eaeb47eb-c77c-462e-a589-db44f28374c3" />
-
-<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
-
-<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/c73b3d0b-15c5-4057-bd1f-bd1cfd60bc00" />
 
 
 
