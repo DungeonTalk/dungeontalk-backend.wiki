@@ -8,6 +8,8 @@
 
 <img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/5308ae9a-60f9-4cc4-a4af-b28e222c1bc4" />
 
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/2a1ee562-ec8c-422e-be78-b3a8310fa6ec" />
+
 <img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/cd532e61-79ed-4fec-994c-05298ebb4396" />
 
 - 채팅방에 접속한 사용자가 대화할 수 있도록 WebSocket + STOMP 기반 채팅 기능을 구현했습니다. 
