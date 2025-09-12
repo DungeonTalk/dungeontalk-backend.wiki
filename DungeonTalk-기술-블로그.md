@@ -71,7 +71,6 @@ DungeonTalk은 **실시간 TRPG 플랫폼**을 목표로 시작된 프로젝트�
 | 토스 공모전 | [Game Challenge Neptune](https://toss.im/apps-in-toss/game-challenge/neptune?utm_source=linkedin&utm_medium=post&utm_campaign=2507_gamechallenge_neptune) |
 | Github Wiki | [DungeonTalk Wiki](https://github.com/DungeonTalk/dungeontalk-backend/wiki) |
 | 협업 가이드 | [협업 가이드 Wiki](https://github.com/DungeonTalk/dungeontalk-backend/wiki/📜-협업-가이드) |
-| 채팅방 UI | [Chat Room Preview](https://preview-mobile-chat-room-design-kzmkmyx5mchdtbh8ojg0.vusercontent.net/) |
 | Git Squash Merge (커밋 병합) | [Git Squash Merge](https://dev-chim.tistory.com/entry/Git-GitHub-Squash-Merge) |
 
 
