@@ -58,14 +58,12 @@
 
 ## 시간 표준화 위한 Instant 클래스 적용
 
-<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
 
-<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/c73b3d0b-15c5-4057-bd1f-bd1cfd60bc00" />
+<img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/5fe6f39c-9a40-428c-85a8-b10607f47496" />
+
+<img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
 
 <img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/737661e5-85b9-4239-a6ff-a0e849a5ee5c" />
-
-<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/eaeb47eb-c77c-462e-a589-db44f28374c3" />
-
 
 
 - 확장성을 고려하여 멀티 서버 및 글로벌 환경에서 발생하는 시간 불일치 문제를 해결하기 위해 Instant 기반의 UTC 표준 시간을 전 서비스에 도입하였습니다. 
