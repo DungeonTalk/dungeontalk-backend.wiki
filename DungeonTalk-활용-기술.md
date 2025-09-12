@@ -56,13 +56,15 @@
 
 ## 시간 표준화 위한 Instant 클래스 적용
 
-<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/eaeb47eb-c77c-462e-a589-db44f28374c3" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/737661e5-85b9-4239-a6ff-a0e849a5ee5c" />
 
-<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/eaeb47eb-c77c-462e-a589-db44f28374c3" />
 
-<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/c73b3d0b-15c5-4057-bd1f-bd1cfd60bc00" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
 
-<img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/737661e5-85b9-4239-a6ff-a0e849a5ee5c" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/c73b3d0b-15c5-4057-bd1f-bd1cfd60bc00" />
+
+
 
 - 확장성을 고려하여 멀티 서버 및 글로벌 환경에서 발생하는 시간 불일치 문제를 해결하기 위해 Instant 기반의 UTC 표준 시간을 전 서비스에 도입하였습니다. 
 - 메시지 생성, DB 저장, 로그 기록에 일관성 있게 적용하여 시간 데이터의 무결성을 확보하였으며 클라이언트 쪽에선 지역 시간대로 변환할 수 있도록 설계하였습니다. 
