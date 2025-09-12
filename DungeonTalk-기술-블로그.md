@@ -49,7 +49,6 @@ DungeonTalk은 **실시간 TRPG 플랫폼**을 목표로 시작된 프로젝트�
 | 주제 | 링크 |
 |------|------|
 |TRPG AI 게임마스터 만들기: 실전 아키텍처 완전 분석|https://github.com/DungeonTalk/dungeontalk-backend/wiki/TRPG-AI-%EA%B2%8C%EC%9E%84%EB%A7%88%EC%8A%A4%ED%84%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0:-%EC%8B%A4%EC%A0%84-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%99%84%EC%A0%84-%EB%B6%84%EC%84%9D|
-|TRPG AI 게임마스터 만들기: 실전 아키텍처 완전 분석|https://github.com/DungeonTalk/dungeontalk-backend/wiki/TRPG-AI-%EA%B2%8C%EC%9E%84%EB%A7%88%EC%8A%A4%ED%84%B0-%EB%A7%8C%EB%93%A4%EA%B8%B0:-%EC%8B%A4%EC%A0%84-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%99%84%EC%A0%84-%EB%B6%84%EC%84%9D|
 |RAG 시스템 비용 비교|https://honored-paradox-fcc.notion.site/RAG-242ac63f126080aa85c6d32e8f74a199|
 |랜덤 매칭 시스템 설계 문서|https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%9E%9C%EB%8D%A4-%EB%A7%A4%EC%B9%AD-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C|
 |매칭 시스템에서 스레드 풀이 필요한 진짜 이유|https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%A7%A4%EC%B9%AD-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%97%90%EC%84%9C-%EC%8A%A4%EB%A0%88%EB%93%9C-%ED%92%80%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C-%EC%A7%84%EC%A7%9C-%EC%9D%B4%EC%9C%A0|
