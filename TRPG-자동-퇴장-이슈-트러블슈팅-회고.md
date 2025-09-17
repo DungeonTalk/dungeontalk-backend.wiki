@@ -136,7 +136,7 @@ public record ErrorPayload(String code, String message) {}
 </ul>
 </li>
 </ul>
-<p>이번 경험을 통해, 단순한 예외 처리 부재가<strong>사용자 경험(UX) 전체를 흔들 수 있다</strong>는 사실을 다시금 확인했다.</p>
+<p>이번 경험을 통해, 단순한 예외 처리 부재가 <strong>사용자 경험(UX) 전체를 흔들 수 있다</strong>는 사실을 다시 한 번 확인했다.</p>
 <p>앞으로는 실시간 통신 흐름에서 예외 처리 전략을 <strong>초기 설계 단계부터 반영</strong>해야 하는 방향으로 진행이 필요하다는 걸 느꼈다.</p>
 <!-- notionvc: 073edc1a-0b37-429f-958a-f5bd61f4a2b4 -->
 
