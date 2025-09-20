@@ -40,9 +40,7 @@
   - 세션이 끊어진 경우 혹은 비정상적인 종료를 조기에 감지
   - 게임 제한 시간 내에 연결이 끊어지지 않도록 하기 위한 안정적인 연결 보장
 
-
 <br/>
-
 
 ## 채팅방 비속어 필터링
 <img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/09ebe3c1-7294-47f6-a6a2-02c3ebcc68a3" />
@@ -96,11 +94,22 @@
 
 ## RAG
 
-
+- [RAG 완전 정복 가이드: 기초부터 실전 구현까지](https://github.com/DungeonTalk/dungeontalk-backend/wiki/RAG-%EC%99%84%EC%A0%84-%EC%A0%95%EB%B3%B5-%EA%B0%80%EC%9D%B4%EB%93%9C:-%EA%B8%B0%EC%B4%88%EB%B6%80%ED%84%B0-%EC%8B%A4%EC%A0%84-%EA%B5%AC%ED%98%84%EA%B9%8C%EC%A7%80)
+- [RAG 시스템 비용 비교](https://github.com/DungeonTalk/dungeontalk-backend/wiki/RAG-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%B9%84%EC%9A%A9-%EB%B9%84%EA%B5%90)
+- [RAG 서비스 트러블슈팅](https://github.com/DungeonTalk/dungeontalk-backend/wiki/RAG-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
 
 <br/>
 
-## ThreadPool을 활용한 게임방 입장 대기열
+## 게임방 입장 대기열
+
+- [매칭 시스템에서 스레드 풀이 필요한 진짜 이유](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%A7%A4%EC%B9%AD-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%97%90%EC%84%9C-%EC%8A%A4%EB%A0%88%EB%93%9C-%ED%92%80%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C-%EC%A7%84%EC%A7%9C-%EC%9D%B4%EC%9C%A0)
+- [랜덤 매칭 시스템 설계 문서](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%9E%9C%EB%8D%A4-%EB%A7%A4%EC%B9%AD-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
+
+<br/>
+
+## 비동기 처리 & 스케줄링 시스템
+
+- [비동기 처리 & 스케줄링 시스템](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC-&-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 
 
 <br/>
