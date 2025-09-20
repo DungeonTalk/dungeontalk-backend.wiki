@@ -8,7 +8,6 @@
 <li><strong>비용</strong>: $0</li>
 <li><strong>제한</strong>: API 호출 횟수 기준 (토큰 개수 아님)</li>
 <li>1회 호출 시마다 0.001 정도 추정</li>
-<li></li>
 </ul>
 
 <h3>유료 티어 (추정)</h3>
