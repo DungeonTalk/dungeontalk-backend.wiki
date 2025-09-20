@@ -58,7 +58,7 @@
 - 다양하고 재미있는 게임 세계관 확보의 어려움
   - 추가 확장판이나 다른 시스템을 구매/학습해야 새로운 세계 경험을 할 수 있습니다.
   - GM 개인의 역량에 따라 세계의 깊이나 재미가 크게 달라집니다.
-  - **문제해결을 위해 RAG 기술 도입하였습니다.**
+  - **문제해결을 위해 [RAG](https://github.com/DungeonTalk/dungeontalk-backend/wiki/RAG-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EC%88%A0-%EB%AC%B8%EC%84%9C-%EC%A0%95%EB%A6%AC) 기술을 도입하였습니다.**
 
 <br/>
 
