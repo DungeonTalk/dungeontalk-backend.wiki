@@ -21,6 +21,93 @@
 
 <br/>
 
+## 보안 강화: WebSocket Handshake 단계 JWT 인증 적용 
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/c199cf8a-a842-4548-befb-c9a8fe13a44e" />
+
+Handshake 단계에서 **JWT를 검증**하고, **블랙리스트 토큰을 차단**, **세션 종료(비정상 포함) 시 방 상태를 멱등적으로 정리**하여 보안성과 일관성을 확보.
+
+### 배경 / 문제 (Situation)
+- 익명·위조·만료 토큰으로 **비정상 접속** 시도가 가능.
+- 네트워크 단절 등 **예기치 않은 종료** 시 채팅방 인원/상태가 꼬일 위험.
+
+### 목표 (Task)
+- WebSocket **Handshake 단계에서 인증을 확정**하고,  
+- 종료 이벤트에서 **방 상태를 일관되게 정리**하는 흐름 확립.
+
+---
+
+## 설계 개요 (Action – 흐름)
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant S as Spring Boot
+    participant CRS as ChatRoomService
+
+    C->>S: CONNECT (JWT, roomId)
+    S->>S: JWT 서명/만료 검증 + 블랙리스트 확인
+    alt 유효
+        S-->>C: CONNECTED
+        Note over S: sessionAttr에 memberId, roomId 저장
+    else 무효/누락/위조
+        S-->>C: ERROR(400/401) 후 연결 거부
+    end
+
+    C-->>S: DISCONNECT/네트워크 끊김
+    S->>CRS: leaveRoom(roomId, memberId) (멱등)
+```
+---
+
+## 구현 (Action – 상세)
+
+### 1) Handshake 인증: `JwtHandshakeInterceptor`
+- **토큰/roomId 추출**: `query` → 없으면 `Authorization: Bearer` 헤더에서 추출
+- **검증**: `jwtProvider.validateToken(token)`으로 **서명·만료 검증**
+- **블랙리스트 차단**: `jwtRedisService.isTokenBlacklisted(token)`이 **true면 거부**
+- **식별자 저장**: `memberId`를 추출하여 `session attributes`에 `memberId`, `roomId` 저장  
+  → 이후 구독/전송/종료 핸들러에서 **일관된 사용자 식별**
+- **보안 로그**: 토큰 **마스킹** 로깅(앞/뒤 4자만 노출)
+
+```
+핵심 로직 발췌 (요지)
+1) token, roomId 추출 → 누락 시 400
+2) validateToken 실패 시 401
+3) isTokenBlacklisted == true ⇒ 401
+4) claims에서 memberId 추출, session attributes 저장
+```
+
+### 2) 비정상 종료 대응: `WebSocketDisconnectHandler`
+- `SessionDisconnectEvent`에서 **`memberId`/`roomId` 조회**
+- `chatRoomService.leaveRoom(roomId, memberId)` **멱등 호출**  
+  → 중복 호출 방지용 `leaveHandled` 플래그로 **재처리 차단**
+- ‘matching’ 가짜 채널은 **무시 처리**로 불필요한 예외 로그 제거
+- 예외별 **로그 레벨 분리**:  
+  `ROOM_NOT_FOUND=debug`, `CAPACITY_EXCEEDED=warn`, 기타=error
+
+### 예외 / 응답 정책
+- **400 (Bad Request)**: 필수 파라미터 누락(`token`/`roomId`)
+- **401 (Unauthorized)**: 토큰 검증 실패(서명/만료) 또는 **블랙리스트 토큰**
+- **감사 로그**: 실패 사유·세션 정보(식별자 마스킹) 기록
+
+### 검증(Validation) 시나리오
+- **정상 접속**: 유효 JWT + 올바른 `roomId` → `CONNECTED`, 이후 `/sub`/`/pub` 정상 동작
+- **만료/위조/블랙리스트 토큰**: Handshake 단계에서 **즉시 거부(401)**, 연결 성립 안 됨
+- **네트워크 단절/탭 종료**: `SessionDisconnectEvent`로 **멱등 퇴장 처리** 확인(중복 없음)
+
+> 토큰 전달 방안: `wss://<host>/ws-chat?token=<JWT>&roomId=<RID>`  
+> 또는 `Authorization: Bearer <JWT>` 헤더(Handshake 요청 시)
+
+
+### 결과 (Result)
+- **비정상 접속(위조·만료·누락·블랙리스트) 즉시 차단**, 인증 우회 재현 없음(테스트 세션 기준)
+- **비정상 종료에도 방 인원/상태가 정상 정리**(멱등 처리·중복 퇴장 방지·노이즈 로그 감소)
+- **서버를 여러 대로 늘려도** 동일 정책으로 접속 제어·메시지 동기화 정상 동작(운영 테스트로 확인)
+
+### 향후 개선(선택)
+- `configureClientInbound/OutboundChannel`에 **ThreadPoolTaskExecutor** 적용(코어/최대 스레드·큐 튜닝)으로 버스트 트래픽 대응력 강화
+- 실패 지표(401/400, DISCONNECT 원인) **메트릭화** 및 알림 룰 추가
+
+<br/>
 
 ## WebSocket 연결 안정성을 위해 Heartbeat 도입하여 지속적인 세션 상태 검증
 
