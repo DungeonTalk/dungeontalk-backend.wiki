@@ -127,6 +127,51 @@ sequenceDiagram
   - 세션이 끊어진 경우 혹은 비정상적인 종료를 조기에 감지
   - 게임 제한 시간 내에 연결이 끊어지지 않도록 하기 위한 안정적인 연결 보장
 
+
+## 동작 개요 (Mermaid)
+```mermaid
+sequenceDiagram
+    participant C as Client
+    participant S as Spring Boot (STOMP Broker)
+    participant R as Valkey/Redis
+    participant CRS as ChatRoomService
+
+    C->>S: CONNECT (roomId, JWT)
+    S-->>C: CONNECTED (Heartbeat 30s/30s 시작)
+
+    Note over S,R: 입장 시<br/>R.SADD chat:room:{id}:users/nicks<br/>→ Pub/Sub로 접속자 수 브로드캐스트
+
+    loop every 30s
+        S->>C: ping
+        C->>S: pong
+    end
+
+    alt ping/pong 누락·네트워크 단절
+        S-->>C: 세션 종료 감지
+        S->>CRS: leaveRoom(roomId, memberId) (멱등)
+        S->>R: SREM users/nicks → Pub/Sub 브로드캐스트
+    else 정상
+        Note over C,S: 세션 유지, 메시지 송수신 안정
+    end
+```
+---
+
+### 요약
+
+| 구&#x2060;분&#x2060; | 내&#x2060;용&#x2060; |
+|---|---|
+| **문제** | 장시간 사용·네트워크 품질 변동으로 **간헐적 끊김** 발생 가능, 끊긴 사용자가 방에 남는 **유령 세션** 및 **인원 카운트 불일치** 위험. |
+| **과제** | 끊김을 **빠르게 감지**하고 **세션·인원 상태를 일관되게 유지**하여 **세션 유지율**을 높일 것. |
+| **행동** | **1) 연결 상태를 주기적으로 확인**: STOMP **Heartbeat 30s/30s** 적용(서버↔클라이언트 ping/pong).<br>**2) Heartbeat 전용 실행 스레드로 안정화**: `ThreadPoolTaskScheduler`(poolSize=2, cancel 시 회수, 프리픽스 지정)로 Heartbeat만 전담 처리.<br>**3) 느린 네트워크 대비**: 전송 채널 설정을 조정(`sendTimeLimit=20s`, `sendBufferSizeLimit=512KB`, `messageSizeLimit=128KB`)해 일시적 지연·버스트 전송을 흡수.<br>**4) 접속자/정원은 Redis로 실시간 관리**: `chat:room:{id}:users`, `...:nicks`에 입·퇴장 반영하고 **Pub/Sub**으로 모든 클라이언트에 즉시 브로드캐스트. **정원 초과는 차단**.<br>**5) 끊김 시 자동 정리**: Heartbeat 미응답·네트워크 단절을 감지하면 `SessionDisconnectEvent`에서 `leaveRoom(roomId, memberId)`를 **멱등 호출**하고, `leaveHandled` 플래그로 **중복 처리 방지**. |
+| **결과** | 테스트 세션에서 **유령 세션 재현 없음**. 방 인원/닉네임이 **클라이언트 표시와 항상 일치**. 끊김이 발생해도 **빠르게 감지·정리**되어 게임 진행 중 **세션 안정성** 향상. 수평 확장(서버 여러 대) 환경에서도 동일 정책으로 **입·퇴장 이벤트가 일관 브로드캐스트**됨(Valkey Pub/Sub 확인). |
+
+### 참고 소스
+- `global.config.WebSocketConfig` — Heartbeat(30s/30s), 전송 채널 파라미터 설정
+- `global.config.StompTaskSchedulerConfig` — `ThreadPoolTaskScheduler`(poolSize=2, removeOnCancelPolicy=true)
+- `global.websocket.WebSocketDisconnectHandler` — 끊김 시 `leaveRoom()` 멱등 처리, 중복 처리 방지 플래그
+- `domain.chat.service.ChatRoomService` — 방 입·퇴장 처리
+- `Redis` 키: `chat:room:{id}:users`, `chat:room:{id}:nicks` (접속자·닉네임 실시간 관리), Pub/Sub 채널로 브로드캐스트
+
 <br/>
 
 ## 채팅방 비속어 필터링
