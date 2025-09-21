@@ -75,6 +75,17 @@
 
 <br/>
 
+## DungeonTalk 개발 초기 설계 초안
+
+<img width="1002" height="750" alt="image" src="https://github.com/user-attachments/assets/9dce20dc-9e5f-476d-a9e2-a05302f270dd" />
+
+<img width="864" height="504" alt="image" src="https://github.com/user-attachments/assets/c6944b28-5a64-42a2-9f66-a51c202051c4" />
+
+
+- 참고링크: https://honored-paradox-fcc.notion.site/DungeonTalk-245ac63f126080a0b5e6e4ac24d8990d
+
+<br/>
+
 ## DungeonTalk의 기능
 
 ### 캐릭터 생성
