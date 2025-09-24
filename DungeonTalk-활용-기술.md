@@ -243,21 +243,7 @@ sequenceDiagram
 
 - [비동기 처리 & 스케줄링 시스템](https://github.com/DungeonTalk/dungeontalk-backend/wiki/%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC-&-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C)
 
-
 <br/>
-
-
-## 서버 분할 관리
-
-
-<br/>
-
-
-## Session 서버 장애 자동 대응 시스템 구축
-
-
-<br/>
-
 
 ## 그 외
 
