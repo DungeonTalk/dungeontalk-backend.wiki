@@ -191,8 +191,6 @@ sequenceDiagram
 
 <img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/5fe6f39c-9a40-428c-85a8-b10607f47496" />
 
-<img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
-
 <img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/737661e5-85b9-4239-a6ff-a0e849a5ee5c" />
 
 
@@ -201,6 +199,8 @@ sequenceDiagram
 - 이를 통해 장애 분석과 로그 추적의 정확도를 높였으며, 글로벌 서비스 확장 시에도 안정적인 시간 관리가 가능하도록 하였습니다.
 - Java의 Instant 타입을 JSON으로 직렬화할 때, 기본 UTC 대신 한국 표준시(KST, Asia/Seoul 시간대) 기준의 사용자가 읽기 좋은 yyyy-MM-dd HH:mm:ss 형식 문자열로 변환해 반환하는 기능 구현하였습니다.
 - 실제 저장은 Instant 형식에 따라 UTC 타임으로 저장되지만 조회 시에는 다음과 같이 저장됩니다.
+
+<img width="1000" height="350" alt="image" src="https://github.com/user-attachments/assets/29feec05-3b5a-4ee1-b22c-a55862768d6d" />
 
 <br/>
 
